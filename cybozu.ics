@@ -2726,6 +2726,20 @@ DESCRIPTION:県警本部でサイバー訓練
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:【Web】訪問の事前説明（ATOK→IME）
+DTSTART:20261202T100000
+DTEND:20261202T104000
+DESCRIPTION:12月2日（水）10:00～10:40のWeb打合せのURLを下記
+ にお送りいたします。\n\nhttps://teams.microsoft.com/meet/4824026
+ 26409906?p=zvDuDFAejVBNRtk2MN\n\n12月3日、4日の評価につきまし
+ ても、評価者の皆様のご都合をご調整いただきありが
+ とうございます。\n\n当日は、今回コンバートしたユー
+ ザー辞書データを用いて、\n\n評価に必要なサンプルや
+ 確認項目を事前に整理したうえで伺わせていただきま
+ す。
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:zoom◆部内ﾐｰﾃｨﾝｸﾞ〔ｵﾝﾗｲﾝ〕 ★事前
  に検討事項をメモに登録！★
 DTSTART:20261202T140000
@@ -2734,6 +2748,32 @@ DESCRIPTION:Zoomミーティングに参加する\n	\nZoomミーティン
  グに参加する\n\nhttps://nagasaki-u-ac-jp.zoom.us/j/81329525587?pwd=T
  2NsWXBWdGtmOXdoWnFxdi9JaGk2QT09\n\nミーティングID：　813　2952　
  5587\nパスコード・　018060\n
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WIFS 2026 Discussion - CEE Finance&Tax Webinar Follow up
+DTSTART:20261203T093000
+DTEND:20261203T103000
+DESCRIPTION:WIFS 2026 Discussion - CEE Finance&Tax Webinar Follow up\n12
+ 月 3日 (木曜日) · 09:30～10:30\nタイムゾーン: Asia/Tokyo\nGoo
+ gle Meet の参加に必要な情報\nビデオ通話のリンク: https:/
+ /meet.google.com/zyz-vvwa-upu\nダイヤルイン: ‪(JP) +81 3-4545-0450
+ ‬ PIN: ‪513 189 868 5254‬#\nその他の電話番号: https://tel.me
+ et/zyz-vvwa-upu?pin=5131898685254\n\n\nWIFSでは Award を設定してお
+ りまして，受賞者に賞金を授与いたします．\nこの賞金
+ の授与に関して，税金の扱いはどのようになりますで
+ しょうか？\nおすすめも含めてアドバイスいただけると
+ 幸いです．\n- 円で授与，ドルで授与，の選択肢\n- 手渡
+ しで授与，銀行振込で授与，の選択肢\n- 資金元が，国
+ 内銀行，IEEE NGCB，の選択肢\n\n賞金の税金についてです
+ が、消費税に限らず、想定される税金全般が気になっ
+ ています。\n例えば、日本の学会で賞金を渡す場合には
+ 源泉徴収税を学会側が差し引いた額を現金で渡すこと
+ が多いかと思います(額面上は源泉徴収前の額)。今回は
+ 、賞金を貰う方が国外であろうと思われるので、どん
+ な処理が必要になるのか。\nまた、NGCBから銀行振込に
+ すれば、このあたりの処理が変わるのか。などです。\n
+ 大雑把な質問で申し訳ございません。
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
@@ -2855,10 +2895,11 @@ SUMMARY:zoom◆部内ﾐｰﾃｨﾝｸﾞ〔ｵﾝﾗｲﾝ〕 ★事前
  に検討事項をメモに登録！★
 DTSTART:20261209T140000
 DTEND:20261209T150000
-DESCRIPTION:Zoomミーティングに参加する\n	\nZoomミーティン
- グに参加する\n\nhttps://nagasaki-u-ac-jp.zoom.us/j/81329525587?pwd=T
- 2NsWXBWdGtmOXdoWnFxdi9JaGk2QT09\n\nミーティングID：　813　2952　
- 5587\nパスコード・　018060\n
+DESCRIPTION:・12月委員会休会？\n・1月の委員会でシステム
+ 更新のまとめ\n・地域連携サーバの件	\n・OTC\n\nZoomミー
+ ティングに参加する\n\nhttps://nagasaki-u-ac-jp.zoom.us/j/81329525
+ 587?pwd=T2NsWXBWdGtmOXdoWnFxdi9JaGk2QT09\n\nミーティングID：　813
+ 　2952　5587\nパスコード・　018060\n
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
@@ -2885,6 +2926,25 @@ SUMMARY:情デ科M1総合演習@文教キャンパス
 DESCRIPTION:
 DTEND;VALUE=DATE;VALUE=DATE:20261211
 DTSTART;VALUE=DATE;VALUE=DATE:20261210
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:【総務課面談室2】iCROWN事業にかかるご説明
+DTSTART:20261210T160000
+DTEND:20261210T163000
+DESCRIPTION:長崎大学病院\n泉川先生、皆さま\n\nお世話に
+ なっております。\nJIHS　iCROWNシステム基盤（基盤構築
+ ）チームの熊澤です。\n\n再お打合せの日程調整にお時
+ 間を要し、大変申し訳ございません。\n\nご提示いただ
+ いた日程のうち、下記のとおり開催させていただきた
+ いと存じます。\nご了解いただければ、当方からWEB会議
+ URLをお送りいたしますので、ご連絡をお待ちしており
+ ます。\n\n2026.12.10(木)16:00-16:30\n・長崎大　泉川先生他\n
+ ・NEC　浅見\n・JIHS　iCROWN運営支援室　後藤\n・JIHS　NW運
+ 営チーム　守山\n・JIHS　システム基盤（基盤構築）チ
+ ーム　星本、熊澤\n\nMicrosoft Teams 会議\nhttps://teams.microsof
+ t.com/meet/472192755681293?p=cxGCYmspGM27m18U3I\n\n会議 ID: 472 192 755 
+ 681 293\nパスコード: CC9rY3Qr\n
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
@@ -2919,6 +2979,16 @@ DTSTART;VALUE=DATE;VALUE=DATE:20261212
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:【説明】人工知能および院内完結型ローカル大規
+ 模言語モデルを用いた電子カルテ情報に基づく疾病発
+ 症リスク予測と個別化人間ドック検査推薦システムの
+ 開発＜場所：医療情報部会議室＞
+DTSTART:20261215T143000
+DTEND:20261215T153000
+DESCRIPTION:
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:zoom◆部内ﾐｰﾃｨﾝｸﾞ〔ｵﾝﾗｲﾝ〕 ★事前
  に検討事項をメモに登録！★
 DTSTART:20261216T140000
@@ -2927,6 +2997,13 @@ DESCRIPTION:Zoomミーティングに参加する\n	\nZoomミーティン
  グに参加する\n\nhttps://nagasaki-u-ac-jp.zoom.us/j/81329525587?pwd=T
  2NsWXBWdGtmOXdoWnFxdi9JaGk2QT09\n\nミーティングID：　813　2952　
  5587\nパスコード・　018060\n
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:B型肝炎ワクチン3回目接種
+DTSTART:20261217T145500
+DTEND:20261217T153000
+DESCRIPTION:
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
@@ -2951,8 +3028,8 @@ DESCRIPTION:
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:情報セキュリティ・情報システム管理委員会＠第
- 一会議室
+SUMMARY:【休会】情報セキュリティ・情報システム管理委
+ 員会＠第一会議室
 DTSTART:20261218T160000
 DTEND:20261218T170000
 DESCRIPTION:
@@ -2963,6 +3040,17 @@ SUMMARY:数学作問会議＠文教キャンパス
 DTSTART:20261221T100000
 DTEND:20261221T120000
 DESCRIPTION:
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:【対面＆Web】論文検索、治験スクリーニング機能
+ 紹介＜医療情報部会議室＞
+DTSTART:20261222T131000
+DTEND:20261222T140000
+DESCRIPTION:クラウドGWを活用したシステムの紹介です。\n
+ \n対面は\n　臨床研究センターの福島先生、鶴丸先生　
+ 参加ですので、\nできれば、\n医療情報部教官はご参加
+ いただけると助かります。\n
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
