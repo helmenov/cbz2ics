@@ -3007,6 +3007,13 @@ DESCRIPTION:
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:入札説明会（多目的指導室）
+DTSTART:20261218T090000
+DTEND:20261218T100000
+DESCRIPTION:
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:研究指導@情デ科
 DTSTART:20261218T090000
 DTEND:20261218T120000
@@ -3268,6 +3275,25 @@ DESCRIPTION:Zoomミーティングに参加する\n	\nZoomミーティン
  グに参加する\n\nhttps://nagasaki-u-ac-jp.zoom.us/j/81329525587?pwd=T
  2NsWXBWdGtmOXdoWnFxdi9JaGk2QT09\n\nミーティングID：　813　2952　
  5587\nパスコード・　018060\n
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:令和8年度セキュリティ研修会？
+DTSTART:20270121T170000
+DTEND:20270121T180000
+DESCRIPTION:演題：「自律的AI時代の情報セキュリティ減災
+ 」\n\n概要：\n本年秋以降，国内のサイバー攻撃が指数
+ 関数的に激増しており，その主因は，今夏に一般開放
+ された自律的エージェント型生成AIの攻撃転用と考えら
+ れます．\nエージェント型AIは自律的にPDCAを高速回転さ
+ せ，誰も予想だにしない脆弱性を自律的に発見し，修
+ 正余力のない相手に無差別攻撃を仕掛けます．当院も
+ 常に偵察・攻撃を受け続けていることは容易に想像さ
+ れます．医療情報部ではネットワーク分離や監視強化
+ などの情報セキュリティ防災（事前対策）を講じてお
+ ります．\n本研修会では，インシデント対策のもう片翼
+ である「減災」のために，職員が「不意の攻撃者」に
+ ならないためのAIとの付き合い方を考えます．\n
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
