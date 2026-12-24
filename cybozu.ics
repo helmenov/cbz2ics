@@ -3521,17 +3521,6 @@ DESCRIPTION:
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NEC定例会〔医療情報部会議室〕
-DTSTART:20270209T140000
-DTEND:20270209T153000
-DESCRIPTION:今後の定例会に関しては以下のZOOM　ID　パス
- ワードで参加をお願い致します。\n \nZoomミーティング
- に参加する\nhttps://nec-global.zoom.us/j/96076067812?pwd=mr32frrLMHaD
- jSD1brxPctyf6fVtcb.1\n\nミーティングID: 960 7606 7812\nパスワー
- ド: 464321
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:zoom◆部内ﾐｰﾃｨﾝｸﾞ〔ｵﾝﾗｲﾝ〕 ★事前
  に検討事項をメモに登録！★
 DTSTART:20270210T140000
@@ -3572,6 +3561,17 @@ SUMMARY:数学作問会議＠文教キャンパス
 DTSTART:20270215T100000
 DTEND:20270215T120000
 DESCRIPTION:
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NEC定例会〔医療情報部会議室〕
+DTSTART:20270216T140000
+DTEND:20270216T153000
+DESCRIPTION:今後の定例会に関しては以下のZOOM　ID　パス
+ ワードで参加をお願い致します。\n \nZoomミーティング
+ に参加する\nhttps://nec-global.zoom.us/j/96076067812?pwd=mr32frrLMHaD
+ jSD1brxPctyf6fVtcb.1\n\nミーティングID: 960 7606 7812\nパスワー
+ ド: 464321
 LOCATION:
 END:VEVENT
 BEGIN:VEVENT
